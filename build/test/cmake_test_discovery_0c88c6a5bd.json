@@ -1,0 +1,37 @@
+{
+  "tests": 5,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "PIDTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "ZeroError",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_pid.cpp",
+          "line": 4
+        },
+        {
+          "name": "PositiveError",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_pid.cpp",
+          "line": 11
+        },
+        {
+          "name": "CapOutputMax",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_pid.cpp",
+          "line": 19
+        },
+        {
+          "name": "CapOutputMin",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_pid.cpp",
+          "line": 27
+        },
+        {
+          "name": "IntegralAntiWindup",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_pid.cpp",
+          "line": 35
+        }
+      ]
+    }
+  ]
+}

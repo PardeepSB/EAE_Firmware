@@ -1,0 +1,437 @@
+Start testing: Jun 03 00:45 Pacific Daylight Time
+----------------------------------------------------------
+1/16 Testing: CanbusTest.ProcessRxReturnsTemperatureAndLevel
+1/16 Test: CanbusTest.ProcessRxReturnsTemperatureAndLevel
+Command: "C:/_GIT/EAE_Firmware/build/test/test_canbus.exe" "--gtest_filter=CanbusTest.ProcessRxReturnsTemperatureAndLevel" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CanbusTest.ProcessRxReturnsTemperatureAndLevel" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CanbusTest.ProcessRxReturnsTemperatureAndLevel
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CanbusTest
+[ RUN      ] CanbusTest.ProcessRxReturnsTemperatureAndLevel
+[CAN RX] Temperature = 65
+[CAN RX] Level Status = 1
+[       OK ] CanbusTest.ProcessRxReturnsTemperatureAndLevel (1 ms)
+[----------] 1 test from CanbusTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.39 sec
+----------------------------------------------------------
+Test Passed.
+"CanbusTest.ProcessRxReturnsTemperatureAndLevel" end time: Jun 03 00:45 Pacific Daylight Time
+"CanbusTest.ProcessRxReturnsTemperatureAndLevel" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/16 Testing: CanbusTest.ProcessTxPrintsPumpAndFanCommands
+2/16 Test: CanbusTest.ProcessTxPrintsPumpAndFanCommands
+Command: "C:/_GIT/EAE_Firmware/build/test/test_canbus.exe" "--gtest_filter=CanbusTest.ProcessTxPrintsPumpAndFanCommands" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CanbusTest.ProcessTxPrintsPumpAndFanCommands" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CanbusTest.ProcessTxPrintsPumpAndFanCommands
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CanbusTest
+[ RUN      ] CanbusTest.ProcessTxPrintsPumpAndFanCommands
+[       OK ] CanbusTest.ProcessTxPrintsPumpAndFanCommands (4 ms)
+[----------] 1 test from CanbusTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"CanbusTest.ProcessTxPrintsPumpAndFanCommands" end time: Jun 03 00:45 Pacific Daylight Time
+"CanbusTest.ProcessTxPrintsPumpAndFanCommands" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/16 Testing: CoolingTest.CapMinTargetPwm
+3/16 Test: CoolingTest.CapMinTargetPwm
+Command: "C:/_GIT/EAE_Firmware/build/test/test_cooling.exe" "--gtest_filter=CoolingTest.CapMinTargetPwm" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CoolingTest.CapMinTargetPwm" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CoolingTest.CapMinTargetPwm
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoolingTest
+[ RUN      ] CoolingTest.CapMinTargetPwm
+[       OK ] CoolingTest.CapMinTargetPwm (0 ms)
+[----------] 1 test from CoolingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"CoolingTest.CapMinTargetPwm" end time: Jun 03 00:45 Pacific Daylight Time
+"CoolingTest.CapMinTargetPwm" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/16 Testing: CoolingTest.CapMaxTargetPwm
+4/16 Test: CoolingTest.CapMaxTargetPwm
+Command: "C:/_GIT/EAE_Firmware/build/test/test_cooling.exe" "--gtest_filter=CoolingTest.CapMaxTargetPwm" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CoolingTest.CapMaxTargetPwm" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CoolingTest.CapMaxTargetPwm
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoolingTest
+[ RUN      ] CoolingTest.CapMaxTargetPwm
+[       OK ] CoolingTest.CapMaxTargetPwm (0 ms)
+[----------] 1 test from CoolingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"CoolingTest.CapMaxTargetPwm" end time: Jun 03 00:45 Pacific Daylight Time
+"CoolingTest.CapMaxTargetPwm" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/16 Testing: CoolingTest.ReservoirDryPumpState
+5/16 Test: CoolingTest.ReservoirDryPumpState
+Command: "C:/_GIT/EAE_Firmware/build/test/test_cooling.exe" "--gtest_filter=CoolingTest.ReservoirDryPumpState" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CoolingTest.ReservoirDryPumpState" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CoolingTest.ReservoirDryPumpState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoolingTest
+[ RUN      ] CoolingTest.ReservoirDryPumpState
+[       OK ] CoolingTest.ReservoirDryPumpState (0 ms)
+[----------] 1 test from CoolingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"CoolingTest.ReservoirDryPumpState" end time: Jun 03 00:45 Pacific Daylight Time
+"CoolingTest.ReservoirDryPumpState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/16 Testing: CoolingTest.ReservoirFullPumpState
+6/16 Test: CoolingTest.ReservoirFullPumpState
+Command: "C:/_GIT/EAE_Firmware/build/test/test_cooling.exe" "--gtest_filter=CoolingTest.ReservoirFullPumpState" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CoolingTest.ReservoirFullPumpState" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CoolingTest.ReservoirFullPumpState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoolingTest
+[ RUN      ] CoolingTest.ReservoirFullPumpState
+[       OK ] CoolingTest.ReservoirFullPumpState (0 ms)
+[----------] 1 test from CoolingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"CoolingTest.ReservoirFullPumpState" end time: Jun 03 00:45 Pacific Daylight Time
+"CoolingTest.ReservoirFullPumpState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/16 Testing: CoolingTest.TransitionToHighTemp
+7/16 Test: CoolingTest.TransitionToHighTemp
+Command: "C:/_GIT/EAE_Firmware/build/test/test_cooling.exe" "--gtest_filter=CoolingTest.TransitionToHighTemp" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CoolingTest.TransitionToHighTemp" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CoolingTest.TransitionToHighTemp
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoolingTest
+[ RUN      ] CoolingTest.TransitionToHighTemp
+[       OK ] CoolingTest.TransitionToHighTemp (0 ms)
+[----------] 1 test from CoolingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"CoolingTest.TransitionToHighTemp" end time: Jun 03 00:45 Pacific Daylight Time
+"CoolingTest.TransitionToHighTemp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/16 Testing: CoolingTest.TransitionFromHighTempToRunning
+8/16 Test: CoolingTest.TransitionFromHighTempToRunning
+Command: "C:/_GIT/EAE_Firmware/build/test/test_cooling.exe" "--gtest_filter=CoolingTest.TransitionFromHighTempToRunning" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CoolingTest.TransitionFromHighTempToRunning" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CoolingTest.TransitionFromHighTempToRunning
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoolingTest
+[ RUN      ] CoolingTest.TransitionFromHighTempToRunning
+[       OK ] CoolingTest.TransitionFromHighTempToRunning (0 ms)
+[----------] 1 test from CoolingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"CoolingTest.TransitionFromHighTempToRunning" end time: Jun 03 00:45 Pacific Daylight Time
+"CoolingTest.TransitionFromHighTempToRunning" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/16 Testing: CoolingTest.TransitionFromHighTempToCooldown
+9/16 Test: CoolingTest.TransitionFromHighTempToCooldown
+Command: "C:/_GIT/EAE_Firmware/build/test/test_cooling.exe" "--gtest_filter=CoolingTest.TransitionFromHighTempToCooldown" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CoolingTest.TransitionFromHighTempToCooldown" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CoolingTest.TransitionFromHighTempToCooldown
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoolingTest
+[ RUN      ] CoolingTest.TransitionFromHighTempToCooldown
+[       OK ] CoolingTest.TransitionFromHighTempToCooldown (0 ms)
+[----------] 1 test from CoolingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"CoolingTest.TransitionFromHighTempToCooldown" end time: Jun 03 00:45 Pacific Daylight Time
+"CoolingTest.TransitionFromHighTempToCooldown" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/16 Testing: CoolingTest.TransitionToCooldownState
+10/16 Test: CoolingTest.TransitionToCooldownState
+Command: "C:/_GIT/EAE_Firmware/build/test/test_cooling.exe" "--gtest_filter=CoolingTest.TransitionToCooldownState" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CoolingTest.TransitionToCooldownState" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CoolingTest.TransitionToCooldownState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoolingTest
+[ RUN      ] CoolingTest.TransitionToCooldownState
+[       OK ] CoolingTest.TransitionToCooldownState (0 ms)
+[----------] 1 test from CoolingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"CoolingTest.TransitionToCooldownState" end time: Jun 03 00:45 Pacific Daylight Time
+"CoolingTest.TransitionToCooldownState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/16 Testing: CoolingTest.TransitionToOffState
+11/16 Test: CoolingTest.TransitionToOffState
+Command: "C:/_GIT/EAE_Firmware/build/test/test_cooling.exe" "--gtest_filter=CoolingTest.TransitionToOffState" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"CoolingTest.TransitionToOffState" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = CoolingTest.TransitionToOffState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CoolingTest
+[ RUN      ] CoolingTest.TransitionToOffState
+[       OK ] CoolingTest.TransitionToOffState (0 ms)
+[----------] 1 test from CoolingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"CoolingTest.TransitionToOffState" end time: Jun 03 00:45 Pacific Daylight Time
+"CoolingTest.TransitionToOffState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/16 Testing: PIDTest.ZeroError
+12/16 Test: PIDTest.ZeroError
+Command: "C:/_GIT/EAE_Firmware/build/test/test_pid.exe" "--gtest_filter=PIDTest.ZeroError" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"PIDTest.ZeroError" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = PIDTest.ZeroError
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PIDTest
+[ RUN      ] PIDTest.ZeroError
+[       OK ] PIDTest.ZeroError (0 ms)
+[----------] 1 test from PIDTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"PIDTest.ZeroError" end time: Jun 03 00:45 Pacific Daylight Time
+"PIDTest.ZeroError" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/16 Testing: PIDTest.PositiveError
+13/16 Test: PIDTest.PositiveError
+Command: "C:/_GIT/EAE_Firmware/build/test/test_pid.exe" "--gtest_filter=PIDTest.PositiveError" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"PIDTest.PositiveError" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = PIDTest.PositiveError
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PIDTest
+[ RUN      ] PIDTest.PositiveError
+[       OK ] PIDTest.PositiveError (0 ms)
+[----------] 1 test from PIDTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"PIDTest.PositiveError" end time: Jun 03 00:45 Pacific Daylight Time
+"PIDTest.PositiveError" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/16 Testing: PIDTest.CapOutputMax
+14/16 Test: PIDTest.CapOutputMax
+Command: "C:/_GIT/EAE_Firmware/build/test/test_pid.exe" "--gtest_filter=PIDTest.CapOutputMax" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"PIDTest.CapOutputMax" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = PIDTest.CapOutputMax
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PIDTest
+[ RUN      ] PIDTest.CapOutputMax
+[       OK ] PIDTest.CapOutputMax (0 ms)
+[----------] 1 test from PIDTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"PIDTest.CapOutputMax" end time: Jun 03 00:45 Pacific Daylight Time
+"PIDTest.CapOutputMax" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/16 Testing: PIDTest.CapOutputMin
+15/16 Test: PIDTest.CapOutputMin
+Command: "C:/_GIT/EAE_Firmware/build/test/test_pid.exe" "--gtest_filter=PIDTest.CapOutputMin" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"PIDTest.CapOutputMin" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = PIDTest.CapOutputMin
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PIDTest
+[ RUN      ] PIDTest.CapOutputMin
+[       OK ] PIDTest.CapOutputMin (0 ms)
+[----------] 1 test from PIDTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"PIDTest.CapOutputMin" end time: Jun 03 00:45 Pacific Daylight Time
+"PIDTest.CapOutputMin" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/16 Testing: PIDTest.IntegralAntiWindup
+16/16 Test: PIDTest.IntegralAntiWindup
+Command: "C:/_GIT/EAE_Firmware/build/test/test_pid.exe" "--gtest_filter=PIDTest.IntegralAntiWindup" "--gtest_also_run_disabled_tests"
+Directory: C:/_GIT/EAE_Firmware/build/test
+"PIDTest.IntegralAntiWindup" start time: Jun 03 00:45 Pacific Daylight Time
+Output:
+----------------------------------------------------------
+Running main() from C:/M/mingw-w64-gtest/src/googletest-release-1.12.1/googletest/src/gtest_main.cc
+Note: Google Test filter = PIDTest.IntegralAntiWindup
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PIDTest
+[ RUN      ] PIDTest.IntegralAntiWindup
+[       OK ] PIDTest.IntegralAntiWindup (0 ms)
+[----------] 1 test from PIDTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"PIDTest.IntegralAntiWindup" end time: Jun 03 00:45 Pacific Daylight Time
+"PIDTest.IntegralAntiWindup" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jun 03 00:45 Pacific Daylight Time

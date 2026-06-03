@@ -1,0 +1,17 @@
+CanbusTest.ProcessRxReturnsTemperatureAndLevel 2 0.19623
+CanbusTest.ProcessTxPrintsPumpAndFanCommands 2 0.085361
+CoolingTest.CapMinTargetPwm 2 0.0867482
+CoolingTest.CapMaxTargetPwm 2 0.0347792
+CoolingTest.ReservoirDryPumpState 2 0.0313048
+CoolingTest.ReservoirFullPumpState 2 0.0308405
+CoolingTest.TransitionToHighTemp 2 0.033145
+CoolingTest.TransitionFromHighTempToRunning 2 0.0375413
+CoolingTest.TransitionFromHighTempToCooldown 2 0.0402461
+CoolingTest.TransitionToCooldownState 2 0.0543326
+CoolingTest.TransitionToOffState 2 0.0314514
+PIDTest.ZeroError 2 0.039244
+PIDTest.PositiveError 2 0.0315596
+PIDTest.CapOutputMax 2 0.0288339
+PIDTest.CapOutputMin 2 0.0305921
+PIDTest.IntegralAntiWindup 2 0.0285402
+---

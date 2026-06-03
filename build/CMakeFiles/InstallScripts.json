@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/_GIT/EAE_Firmware/build/cmake_install.cmake",
+		"C:/_GIT/EAE_Firmware/build/app/cmake_install.cmake",
+		"C:/_GIT/EAE_Firmware/build/test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

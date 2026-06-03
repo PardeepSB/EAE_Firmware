@@ -1,0 +1,5 @@
+if(EXISTS "C:/_GIT/EAE_Firmware/build/test/test_cooling[1]_tests.cmake")
+  include("C:/_GIT/EAE_Firmware/build/test/test_cooling[1]_tests.cmake")
+else()
+  add_test(test_cooling_NOT_BUILT test_cooling_NOT_BUILT)
+endif()

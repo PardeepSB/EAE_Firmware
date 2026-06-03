@@ -1,0 +1,2 @@
+C:/msys64/mingw64/bin/ar.exe qc libapp_lib.a CMakeFiles/app_lib.dir/cooling.cpp.obj CMakeFiles/app_lib.dir/canbus.cpp.obj CMakeFiles/app_lib.dir/pid.cpp.obj CMakeFiles/app_lib.dir/utils.cpp.obj
+C:/msys64/mingw64/bin/ranlib.exe libapp_lib.a

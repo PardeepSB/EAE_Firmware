@@ -1,0 +1,5 @@
+add_test([=[CanbusTest.ProcessRxReturnsTemperatureAndLevel]=]  C:/_GIT/EAE_Firmware/build/test/test_canbus.exe [==[--gtest_filter=CanbusTest.ProcessRxReturnsTemperatureAndLevel]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[CanbusTest.ProcessRxReturnsTemperatureAndLevel]=]  PROPERTIES DEF_SOURCE_LINE C:/_GIT/EAE_Firmware/test/test_canbus.cpp:6 WORKING_DIRECTORY C:/_GIT/EAE_Firmware/build/test SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[CanbusTest.ProcessTxPrintsPumpAndFanCommands]=]  C:/_GIT/EAE_Firmware/build/test/test_canbus.exe [==[--gtest_filter=CanbusTest.ProcessTxPrintsPumpAndFanCommands]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[CanbusTest.ProcessTxPrintsPumpAndFanCommands]=]  PROPERTIES DEF_SOURCE_LINE C:/_GIT/EAE_Firmware/test/test_canbus.cpp:14 WORKING_DIRECTORY C:/_GIT/EAE_Firmware/build/test SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_canbus_TESTS CanbusTest.ProcessRxReturnsTemperatureAndLevel CanbusTest.ProcessTxPrintsPumpAndFanCommands)

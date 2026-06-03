@@ -1,0 +1,57 @@
+{
+  "tests": 9,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "CoolingTest",
+      "tests": 9,
+      "testsuite": [
+        {
+          "name": "CapMinTargetPwm",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_cooling.cpp",
+          "line": 14
+        },
+        {
+          "name": "CapMaxTargetPwm",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_cooling.cpp",
+          "line": 23
+        },
+        {
+          "name": "ReservoirDryPumpState",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_cooling.cpp",
+          "line": 32
+        },
+        {
+          "name": "ReservoirFullPumpState",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_cooling.cpp",
+          "line": 44
+        },
+        {
+          "name": "TransitionToHighTemp",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_cooling.cpp",
+          "line": 57
+        },
+        {
+          "name": "TransitionFromHighTempToRunning",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_cooling.cpp",
+          "line": 70
+        },
+        {
+          "name": "TransitionFromHighTempToCooldown",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_cooling.cpp",
+          "line": 83
+        },
+        {
+          "name": "TransitionToCooldownState",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_cooling.cpp",
+          "line": 97
+        },
+        {
+          "name": "TransitionToOffState",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_cooling.cpp",
+          "line": 107
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+add_library(app_lib STATIC
+    cooling.cpp
+    canbus.cpp
+    pid.cpp
+    utils.cpp
+)
+
+target_include_directories(app_lib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_compile_options(app_lib PRIVATE -Wall -Wextra)

@@ -1,0 +1,22 @@
+{
+  "tests": 2,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "CanbusTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ProcessRxReturnsTemperatureAndLevel",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_canbus.cpp",
+          "line": 6
+        },
+        {
+          "name": "ProcessTxPrintsPumpAndFanCommands",
+          "file": "C:\/_GIT\/EAE_Firmware\/test\/test_canbus.cpp",
+          "line": 14
+        }
+      ]
+    }
+  ]
+}
