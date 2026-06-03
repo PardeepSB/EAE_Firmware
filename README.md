@@ -8,7 +8,7 @@ From the `EAE_Firmware` folder, run the following:
 
 ### Build & Run
 
-..\EAE_Firmware> .\.scripts\build.cmd [setpoint]
+..\EAE_Firmware> ```.\.scripts\build.cmd [setpoint]```
 
 ## AI usage:
 
