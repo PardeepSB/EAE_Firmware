@@ -1,5 +1,7 @@
 # EAE_Firmware Submission
 
+Closed-loop cooling system simulation.
+
 This software was written following Google C++ Style Guide
 You can compile the executable using build.cmd
 
